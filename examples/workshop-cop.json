@@ -1,0 +1,20 @@
+{
+  "_note": "Invented example data in Colombian pesos (no decimals). Names and numbers are made up.",
+  "event": "Ceramics workshop (example)",
+  "date": "2026-05-09",
+  "currency": {"code": "COP", "symbol": "$", "decimals": 0, "thousands_sep": ".", "decimal_sep": ","},
+  "hosts": [
+    {"name": "Ana", "share": 60},
+    {"name": "Bea", "share": 40}
+  ],
+  "tickets": [
+    {"label": "Ticket", "price": 95000, "quantity": 7}
+  ],
+  "fees": [
+    {"label": "Payment gateway (3.5%)", "percent": "3.5"}
+  ],
+  "costs": [
+    {"label": "Clay", "amount": 84000, "paid_by": "Bea"},
+    {"label": "Studio rental", "amount": 150000, "paid_by": "Ana"}
+  ]
+}

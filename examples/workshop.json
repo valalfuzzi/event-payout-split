@@ -1,0 +1,26 @@
+{
+  "_note": "Invented example data. Names and numbers are made up.",
+  "event": "Watercolor workshop (example)",
+  "date": "2026-03-14",
+  "currency": {"code": "USD", "symbol": "$", "decimals": 2},
+  "hosts": [
+    {"name": "Ana", "share": 50},
+    {"name": "Bea", "share": 30},
+    {"name": "Cleo", "share": 20}
+  ],
+  "collected_by": "Ana",
+  "tickets": [
+    {"label": "Early bird", "price": "25.00", "quantity": 8},
+    {"label": "Regular", "price": "35.00", "quantity": 12},
+    {"label": "At the door (cash)", "price": "40.00", "quantity": 2, "collected_by": "Bea"}
+  ],
+  "fees": [
+    {"label": "Ticket platform (5%)", "percent": "5"},
+    {"label": "Card processing (2.9% + $0.30)", "percent": "2.9", "per_ticket": "0.30"}
+  ],
+  "costs": [
+    {"label": "Venue rental", "amount": "180.00", "paid_by": "Bea"},
+    {"label": "Paper and paints", "amount": "96.45", "paid_by": "Cleo"},
+    {"label": "Snacks", "amount": "23.10", "paid_by": "Ana"}
+  ]
+}
